@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Aura Beauty Bar - Shop Luxury Collections</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,typography,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0"
+        rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet" />
+    <script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        primary: "#E11D48", // Brand red
+                        "background-light": "#FFFFFF",
+                        "background-dark": "#0F172A",
+                    },
+                    fontFamily: {
+                        display: ["Inter", "sans-serif"],
+                    },
+                    borderRadius: {
+                        DEFAULT: "0.5rem",
+                    },
+                },
+            },
+        };
+    </script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+    </style>
+</head>
+
+<body class="bg-slate-50 dark:bg-slate-900 text-slate-900 dark:text-slate-100 transition-colors duration-300">
+    <!-- Header -->
+    <header class="sticky top-0 z-50 bg-black text-white shadow-md">
+        <div class="container mx-auto px-4 md:px-8 py-4 flex items-center justify-between">
+            <div class="flex items-center gap-2">
+                <a href="index.html" class="text-2xl font-extrabold tracking-tighter flex items-center">
+                    aura beauty bar<span class="text-primary">.</span>
+                </a>
+                <div
+                    class="hidden md:block text-[10px] uppercase tracking-widest opacity-70 ml-2 border-l border-white/20 pl-2">
+                    (luxury family salon)
+                </div>
+            </div>
+            <nav class="hidden md:flex items-center space-x-8 text-xs font-semibold tracking-widest uppercase">
+                <a class="flex items-center gap-2 hover:text-primary transition-colors" href="services.html">
+                    <span class="material-icons text-lg">home_repair_service</span> SERVICES
+                </a>
+                <a class="flex items-center gap-2 text-primary transition-colors" href="shop.html">
+                    <span class="material-icons text-lg">shopping_bag</span> SHOP
+                </a>
+                <a class="flex items-center gap-2 hover:text-primary transition-colors" href="about.html">
+                    <span class="material-icons text-lg">list_alt</span> ABOUT US
+                </a>
+            </nav>
+            <div class="flex items-center gap-4">
+                <button class="md:hidden material-icons">menu</button>
+                <a href="booking.html"
+                    class="bg-primary text-white px-5 py-2 rounded-full text-xs font-bold uppercase tracking-wider hover:opacity-90 transition-opacity">
+                    Book Now
+                </a>
+                <div class="relative cursor-pointer">
+                    <span class="material-icons text-white">shopping_cart</span>
+                    <span
+                        class="absolute -top-1 -right-1 bg-primary text-white text-[10px] w-4 h-4 rounded-full flex items-center justify-center font-bold">3</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container mx-auto px-4 md:px-8 py-12">
+        <div class="flex flex-col md:flex-row gap-8">
+            <!-- Sidebar -->
+            <aside class="w-full md:w-64 flex-shrink-0 space-y-8">
+                <!-- Search -->
+                <div>
+                    <h3 class="text-xs font-bold uppercase tracking-widest text-slate-500 mb-4">Search</h3>
+                    <div class="relative">
+                        <input type="text" placeholder="Search products..."
+                            class="w-full bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-md py-2 px-4 text-sm focus:outline-none focus:border-primary transition-colors">
+                        <span class="material-icons absolute right-3 top-2.5 text-slate-400 text-sm">search</span>
+                    </div>
+                </div>
+
+                <!-- Categories -->
+                <div>
+                    <h3 class="text-xs font-bold uppercase tracking-widest text-slate-500 mb-4">Categories</h3>
+                    <div class="space-y-3">
+                        <label class="flex items-center gap-3 cursor-pointer group">
+                            <input type="checkbox" checked
+                                class="rounded text-primary focus:ring-primary border-slate-300">
+                            <span class="text-sm font-medium group-hover:text-primary transition-colors">All
+                                Products</span>
+                        </label>
+                        <label class="flex items-center gap-3 cursor-pointer group">
+                            <input type="checkbox" class="rounded text-primary focus:ring-primary border-slate-300">
+                            <span class="text-sm font-medium group-hover:text-primary transition-colors">Hair
+                                Care</span>
+                        </label>
+                        <label class="flex items-center gap-3 cursor-pointer group">
+                            <input type="checkbox" class="rounded text-primary focus:ring-primary border-slate-300">
+                            <span class="text-sm font-medium group-hover:text-primary transition-colors">Skin
+                                Care</span>
+                        </label>
+                        <label class="flex items-center gap-3 cursor-pointer group">
+                            <input type="checkbox" class="rounded text-primary focus:ring-primary border-slate-300">
+                            <span class="text-sm font-medium group-hover:text-primary transition-colors">Exclusive
+                                Kits</span>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Price Range -->
+                <div>
+                    <h3 class="text-xs font-bold uppercase tracking-widest text-slate-500 mb-4">Price Range</h3>
+                    <div class="space-y-3">
+                        <label class="flex items-center gap-3 cursor-pointer group">
+                            <input type="radio" name="price" class="text-primary focus:ring-primary border-slate-300">
+                            <span class="text-sm font-medium group-hover:text-primary transition-colors">₹0 -
+                                ₹4,000</span>
+                        </label>
+                        <label class="flex items-center gap-3 cursor-pointer group">
+                            <input type="radio" name="price" class="text-primary focus:ring-primary border-slate-300">
+                            <span class="text-sm font-medium group-hover:text-primary transition-colors">₹4,000 -
+                                ₹12,000</span>
+                        </label>
+                        <label class="flex items-center gap-3 cursor-pointer group">
+                            <input type="radio" name="price" class="text-primary focus:ring-primary border-slate-300">
+                            <span class="text-sm font-medium group-hover:text-primary transition-colors">₹12,000+</span>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Banner -->
+                <div class="bg-red-50 dark:bg-red-900/20 p-6 rounded-lg border border-red-100 dark:border-red-900/50">
+                    <div
+                        class="w-10 h-10 bg-primary rounded-full flex items-center justify-center text-white mb-4 shadow-lg shadow-primary/30">
+                        <span class="material-icons">verified</span>
+                    </div>
+                    <h4 class="font-bold text-slate-900 dark:text-white mb-2">Authentic Quality</h4>
+                    <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">
+                        All products are professional salon-grade used by our experts at Aura.
+                    </p>
+                </div>
+            </aside>
+
+            <!-- Product Grid -->
+            <div class="flex-1">
+                <!-- Top Bar -->
+                <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center mb-8 gap-4">
+                    <div>
+                        <div class="flex items-center gap-2 text-[10px] uppercase tracking-widest text-slate-500 mb-1">
+                            <a href="index.html" class="hover:text-primary">Home</a>
+                            <span>/</span>
+                            <span>Shop All Products</span>
+                        </div>
+                        <h1 class="text-3xl font-extrabold text-slate-900 dark:text-white tracking-tight">LUXURY
+                            COLLECTIONS</h1>
+                    </div>
+                    <div class="flex items-center gap-4">
+                        <span class="text-xs text-slate-500 font-medium">Showing 1-6 of 48 products</span>
+                        <select
+                            class="bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-xs font-bold uppercase tracking-wider py-2 pl-4 pr-8 rounded-md focus:outline-none focus:border-primary cursor-pointer">
+                            <option>Sort By: Newest</option>
+                            <option>Price: Low to High</option>
+                            <option>Price: High to Low</option>
+                            <option>Best Selling</option>
+                        </select>
+                    </div>
+                </div>
+
+                <!-- Products -->
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Product 1 -->
+                    <div class="group">
+                        <div
+                            class="relative bg-white dark:bg-slate-800 rounded-lg overflow-hidden mb-4 border border-slate-100 dark:border-slate-700 aspect-[4/5] hover:shadow-xl transition-all duration-300">
+                            <span
+                                class="absolute top-4 left-4 bg-primary text-white text-[10px] font-bold px-3 py-1 rounded-full uppercase tracking-wider z-10">New</span>
+                            <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuCyueFU6xwCWEEOq6yVUbteqflxcshjpMOelzBzXYoEPrVtBpVNUDlxGyvIdTm0vGuvyONwwkz6RTbulMMVwzLdfbcQY7nw7hqNZ0u0bE5m_XgJVQnNJaZ_i4ZIZrOUnozDGQHYrYXQWEhiUWPCYnjyvKazjcvEyeujKeUOMs8u8tGcx_G7UyQfflzwFmzlX7xIFBpLAIh5tr8H0Yw0y76aINvunnILBgmET5JAESlk5mBIJ6mQdAZgLigOkHSPh0WSrHD2ky84kg"
+                                alt="Product"
+                                class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                            <a href="product-detail.html"
+                                class="absolute bottom-4 left-4 right-4 bg-slate-900 text-white py-3 rounded text-xs font-bold uppercase tracking-widest text-center opacity-0 group-hover:opacity-100 transition-opacity transform translate-y-2 group-hover:translate-y-0 shadow-lg flex items-center justify-center gap-2 hover:bg-primary">
+                                <span class="material-icons text-sm">shopping_cart</span> Add to Cart
+                            </a>
+                        </div>
+                        <div>
+                            <div class="flex justify-between items-start mb-1">
+                                <h3
+                                    class="font-bold text-lg text-slate-900 dark:text-white group-hover:text-primary transition-colors cursor-pointer">
+                                    Silk Infusion Serum</h3>
+                                <span class="text-primary font-bold text-lg">₹7,120</span>
+                            </div>
+                            <p class="text-xs text-slate-500 dark:text-slate-400 line-clamp-2 leading-relaxed">Deeply
+                                hydrating treatment for instant radiance and youthful glow using botanical extracts.</p>
+                        </div>
+                    </div>
+
+                    <!-- Product 2 -->
+                    <div class="group">
+                        <div
+                            class="relative bg-white dark:bg-slate-800 rounded-lg overflow-hidden mb-4 border border-slate-100 dark:border-slate-700 aspect-[4/5] hover:shadow-xl transition-all duration-300">
+                            <span
+                                class="absolute top-4 left-4 bg-yellow-500 text-white text-[10px] font-bold px-3 py-1 rounded-full uppercase tracking-wider z-10">Bestseller</span>
+                            <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuCNNej-DM4Zry-r2F1GTsc1JzlccadugG23dy_G--1vwLn138LjtnWVAYauy9Kpof38-slGv_1MYlWnfc96Msdk1khU3c3f26zqcfr2QlNodb6skWsXNGuAaM3jIr1gVIBkwU54G2EzvmGOhjH7E0F7O9DkDeufb2hMcNlSZNn7PMr9XEO1FfFw-8ONqgjimM19Vm2IUVXRSKYUGU8FVeajqzv2tPUNmjumMqNWn26NjzGtHHLZhzvteySUne2DpzKrXGUnQb5dQQ"
+                                alt="Product"
+                                class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                            <button
+                                class="absolute bottom-4 left-4 right-4 bg-slate-900 text-white py-3 rounded text-xs font-bold uppercase tracking-widest text-center opacity-0 group-hover:opacity-100 transition-opacity transform translate-y-2 group-hover:translate-y-0 shadow-lg flex items-center justify-center gap-2 hover:bg-primary">
+                                <span class="material-icons text-sm">shopping_cart</span> Add to Cart
+                            </button>
+                        </div>
+                        <div>
+                            <div class="flex justify-between items-start mb-1">
+                                <h3
+                                    class="font-bold text-lg text-slate-900 dark:text-white group-hover:text-primary transition-colors cursor-pointer">
+                                    Volumizing Duo Kit</h3>
+                                <span class="text-primary font-bold text-lg">₹9,600</span>
+                            </div>
+                            <p class="text-xs text-slate-500 dark:text-slate-400 line-clamp-2 leading-relaxed">The
+                                ultimate pair for limp hair. Adds weightless volume and salon-grade structure.</p>
+                        </div>
+                    </div>
+
+                    <!-- Product 3 -->
+                    <div class="group">
+                        <div
+                            class="relative bg-white dark:bg-slate-800 rounded-lg overflow-hidden mb-4 border border-slate-100 dark:border-slate-700 aspect-[4/5] hover:shadow-xl transition-all duration-300">
+                            <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuAhFJdtoxW6UnvXjqQBmINRbwj5pfhj7NRjaLb3YURkVLIgzeAgkPth2JHBr7cN3JzWVzvhXRxHOyJmf1fI5KJqKChBjliDhszTbD5NQVN36GJ782vebN2aorI4xN02Ng_VzvVSAtSMiAj5SvZdGcf9myIcgWPraCsWhnTvBZWFqx2vB5rf_vc-lEHDB4C3HX8yI317kES0F2w7q7qlV1Rom5sq1zIgD1bYnIcz1CZ0lyLqIFZ1ihFVdGGIoHERGV3kKbUGEJ2xvA"
+                                alt="Product"
+                                class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                            <button
+                                class="absolute bottom-4 left-4 right-4 bg-slate-900 text-white py-3 rounded text-xs font-bold uppercase tracking-widest text-center opacity-0 group-hover:opacity-100 transition-opacity transform translate-y-2 group-hover:translate-y-0 shadow-lg flex items-center justify-center gap-2 hover:bg-primary">
+                                <span class="material-icons text-sm">shopping_cart</span> Add to Cart
+                            </button>
+                        </div>
+                        <div>
+                            <div class="flex justify-between items-start mb-1">
+                                <h3
+                                    class="font-bold text-lg text-slate-900 dark:text-white group-hover:text-primary transition-colors cursor-pointer">
+                                    24K Argan Elixir</h3>
+                                <span class="text-primary font-bold text-lg">₹3,600</span>
+                            </div>
+                            <p class="text-xs text-slate-500 dark:text-slate-400 line-clamp-2 leading-relaxed">Infused
+                                with pure argan oil and silk proteins for an ultra-luxurious hair finish.</p>
+                        </div>
+                    </div>
+
+                    <!-- Product 4 -->
+                    <div class="group">
+                        <div
+                            class="relative bg-white dark:bg-slate-800 rounded-lg overflow-hidden mb-4 border border-slate-100 dark:border-slate-700 aspect-[4/5] hover:shadow-xl transition-all duration-300">
+                            <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuCqdwBMUGvJOxbPOruJFUziEQAxVtvfvngiCGDOoCB9hXuMmAJvQ6RbOnk_0I0L7oH8gvyhomwXLsRvOEIJcSKnhdyh3jwjbPTlnQGF0PO7iVCVHJXeC1MTuR0kh4SHBTCmvraxQUiNEeS6xPGPyoOl5VMTvR0enzDUwbEG2AZl-_rcXCbpaCJ3nEa22-SWeL9Y1YBu_zTEqvpRyFD81ky6sc1iawMzzEIEj8ksJhef5p3IHHyNTqXV9v9z5nIW0icMCLdGw6IwhA"
+                                alt="Product"
+                                class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                            <button
+                                class="absolute bottom-4 left-4 right-4 bg-slate-900 text-white py-3 rounded text-xs font-bold uppercase tracking-widest text-center opacity-0 group-hover:opacity-100 transition-opacity transform translate-y-2 group-hover:translate-y-0 shadow-lg flex items-center justify-center gap-2 hover:bg-primary">
+                                <span class="material-icons text-sm">shopping_cart</span> Add to Cart
+                            </button>
+                        </div>
+                        <div>
+                            <div class="flex justify-between items-start mb-1">
+                                <h3
+                                    class="font-bold text-lg text-slate-900 dark:text-white group-hover:text-primary transition-colors cursor-pointer">
+                                    O2 Purifying Wash</h3>
+                                <span class="text-primary font-bold text-lg">₹2,800</span>
+                            </div>
+                            <p class="text-xs text-slate-500 dark:text-slate-400 line-clamp-2 leading-relaxed">
+                                Oxygen-rich formula that cleanses deeply without stripping natural moisture.</p>
+                        </div>
+                    </div>
+
+                    <!-- Product 5 -->
+                    <div class="group">
+                        <div
+                            class="relative bg-white dark:bg-slate-800 rounded-lg overflow-hidden mb-4 border border-slate-100 dark:border-slate-700 aspect-[4/5] hover:shadow-xl transition-all duration-300">
+                            <span
+                                class="absolute top-4 left-4 bg-slate-900 text-white text-[10px] font-bold px-3 py-1 rounded-full uppercase tracking-wider z-10">Limited</span>
+                            <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuCUQDf4P_UGl3yZMSoH4gK2ZZZdniQWmt7rUvMAY_JIlWSDcj8fXa5pR1PDqkquVp2MWzy2_YcCoVooK9QkYqtsOV7WzaqXbOHkQ216sf1SpynLRuXvx3O1TfqSmsHEUAQHE8nVahqesBrb4jYRtg0GqVzKTDPC2diETpmDKmMQ0LMZDLSc_FaYV_YdgFBg8dXN4k5kRq88YKQOYMTV9iuYjX_OgZYbh-iLrBWldgAS5SvzR7yCVIu4ImwreuPOJ5dcJi2KhNMFHw"
+                                alt="Product"
+                                class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                            <button
+                                class="absolute bottom-4 left-4 right-4 bg-slate-900 text-white py-3 rounded text-xs font-bold uppercase tracking-widest text-center opacity-0 group-hover:opacity-100 transition-opacity transform translate-y-2 group-hover:translate-y-0 shadow-lg flex items-center justify-center gap-2 hover:bg-primary">
+                                <span class="material-icons text-sm">shopping_cart</span> Add to Cart
+                            </button>
+                        </div>
+                        <div>
+                            <div class="flex justify-between items-start mb-1">
+                                <h3
+                                    class="font-bold text-lg text-slate-900 dark:text-white group-hover:text-primary transition-colors cursor-pointer">
+                                    Velvet Night Mask</h3>
+                                <span class="text-primary font-bold text-lg">₹8,800</span>
+                            </div>
+                            <p class="text-xs text-slate-500 dark:text-slate-400 line-clamp-2 leading-relaxed">A rich
+                                overnight restorative mask designed to repair skin barrier while you sleep.</p>
+                        </div>
+                    </div>
+
+                    <!-- Product 6 -->
+                    <div class="group">
+                        <div
+                            class="relative bg-white dark:bg-slate-800 rounded-lg overflow-hidden mb-4 border border-slate-100 dark:border-slate-700 aspect-[4/5] hover:shadow-xl transition-all duration-300">
+                            <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuCBqP_qlDBJCzPzg0Bi0ODOeCMNNsY9gKba6YBZy4-aZkOXPCujv2W_l1NyhwVGEumvXuUQl6lWhPeW3SE_pBZBE3kObPF1T8nzTY264jAIOWdSnotQOdUZRi6N5xa939ZYXDYPx8frP4PkY3j1reLZ8mIJalwOBGslqIrnlVYZHbM80jpvtHy23iSsr1WJYS6GnOe4emry5S2jlNAo8-mgqHpDhH3WNREDB-LUXLQWYzKUgCANDDxbqgLzM3_GgeKKwtPqB5Izew"
+                                alt="Product"
+                                class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                            <button
+                                class="absolute bottom-4 left-4 right-4 bg-slate-900 text-white py-3 rounded text-xs font-bold uppercase tracking-widest text-center opacity-0 group-hover:opacity-100 transition-opacity transform translate-y-2 group-hover:translate-y-0 shadow-lg flex items-center justify-center gap-2 hover:bg-primary">
+                                <span class="material-icons text-sm">shopping_cart</span> Add to Cart
+                            </button>
+                        </div>
+                        <div>
+                            <div class="flex justify-between items-start mb-1">
+                                <h3
+                                    class="font-bold text-lg text-slate-900 dark:text-white group-hover:text-primary transition-colors cursor-pointer">
+                                    Root Repair Masque</h3>
+                                <span class="text-primary font-bold text-lg">₹4,400</span>
+                            </div>
+                            <p class="text-xs text-slate-500 dark:text-slate-400 line-clamp-2 leading-relaxed">
+                                Concentrated repair for chemically treated hair. Rebuilds strength from within.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Pagination -->
+                <div class="flex justify-center mt-12 gap-2">
+                    <button
+                        class="w-10 h-10 rounded border border-slate-200 dark:border-slate-700 flex items-center justify-center text-slate-500 hover:border-primary hover:text-primary transition-all">
+                        <span class="material-icons text-sm">chevron_left</span>
+                    </button>
+                    <button
+                        class="w-10 h-10 rounded bg-primary text-white flex items-center justify-center font-bold text-sm shadow-lg shadow-primary/30">1</button>
+                    <button
+                        class="w-10 h-10 rounded border border-slate-200 dark:border-slate-700 flex items-center justify-center text-slate-500 hover:border-primary hover:text-primary transition-all font-medium text-sm">2</button>
+                    <button
+                        class="w-10 h-10 rounded border border-slate-200 dark:border-slate-700 flex items-center justify-center text-slate-500 hover:border-primary hover:text-primary transition-all font-medium text-sm">3</button>
+                    <span class="w-10 h-10 flex items-center justify-center text-slate-400">...</span>
+                    <button
+                        class="w-10 h-10 rounded border border-slate-200 dark:border-slate-700 flex items-center justify-center text-slate-500 hover:border-primary hover:text-primary transition-all font-medium text-sm">8</button>
+                    <button
+                        class="w-10 h-10 rounded border border-slate-200 dark:border-slate-700 flex items-center justify-center text-slate-500 hover:border-primary hover:text-primary transition-all">
+                        <span class="material-icons text-sm">chevron_right</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-black text-white py-12 border-t border-slate-800">
+        <div class="container mx-auto px-4 md:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
+                <div class="col-span-1 md:col-span-1">
+                    <div class="text-3xl font-extrabold tracking-tighter mb-4">
+                        aura beauty bar<span class="text-primary">.</span>
+                    </div>
+                    <p class="text-slate-400 text-sm leading-relaxed mb-6">
+                        The ultimate destination for luxury beauty and wellness. Experience premium hair, skin, and spa
+                        services delivered by experts.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a class="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center hover:bg-primary transition-colors"
+                            href="#">
+                            <span class="material-icons text-sm">facebook</span>
+                        </a>
+                        <a class="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center hover:bg-primary transition-colors"
+                            href="#">
+                            <span class="material-icons text-sm">photo_camera</span>
+                        </a>
+                        <a class="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center hover:bg-primary transition-colors"
+                            href="#">
+                            <span class="material-icons text-sm">alternate_email</span>
+                        </a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="font-bold uppercase tracking-widest text-sm mb-6">Quick Links</h4>
+                    <ul class="space-y-4 text-sm text-slate-400">
+                        <li><a class="hover:text-white transition-colors" href="services.html">Our Services</a></li>
+                        <li><a class="hover:text-white transition-colors" href="#">Find a Store</a></li>
+                        <li><a class="hover:text-white transition-colors" href="#">Academy</a></li>
+                        <li><a class="hover:text-white transition-colors" href="about.html">Contact Us</a></li>
+                        <li><a class="hover:text-white transition-colors" href="admin-appointments.html">Admin Panel</a>
+                        </li>
+                        <li><a class="hover:text-white transition-colors" href="home-service-booking.html">Home
+                                Service</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold uppercase tracking-widest text-sm mb-6">Support</h4>
+                    <ul class="space-y-4 text-sm text-slate-400">
+                        <li><a class="hover:text-white transition-colors" href="#">FAQs</a></li>
+                        <li><a class="hover:text-white transition-colors" href="#">Terms of Service</a></li>
+                        <li><a class="hover:text-white transition-colors" href="#">Privacy Policy</a></li>
+                        <li><a class="hover:text-white transition-colors" href="#">Return Policy</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold uppercase tracking-widest text-sm mb-6">Newsletter</h4>
+                    <p class="text-sm text-slate-400 mb-4">Get the latest beauty trends and salon offers.</p>
+                    <div class="flex">
+                        <input class="bg-slate-900 border-none rounded-l-lg py-3 px-4 w-full focus:ring-1 ring-primary"
+                            placeholder="Email" type="text" />
+                        <button class="bg-primary px-4 rounded-r-lg"><span class="material-icons">send</span></button>
+                    </div>
+                </div>
+            </div>
+            <div
+                class="pt-8 border-t border-slate-800 flex flex-col md:flex-row items-center justify-between gap-4 text-xs text-slate-500 uppercase tracking-widest">
+                <p>© 2024 Aura Beauty Bar. All rights reserved.</p>
+                <div class="flex gap-6">
+                    <span class="flex items-center gap-1"><span class="material-icons text-xs">verified_user</span>
+                        Secure Checkout</span>
+                    <span class="flex items-center gap-1"><span class="material-icons text-xs">local_shipping</span>
+                        Fast Delivery</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <button
+        class="fixed bottom-6 right-6 w-14 h-14 rounded-full bg-slate-900 text-white dark:bg-white dark:text-slate-900 shadow-2xl flex items-center justify-center z-50 hover:scale-110 active:scale-95 transition-all"
+        onclick="document.documentElement.classList.toggle('dark')">
+        <span class="material-icons dark:hidden">dark_mode</span>
+        <span class="material-icons hidden dark:block">light_mode</span>
+    </button>
+</body>
+
+</html>

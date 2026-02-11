@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html class="light" lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+  <title>Service Detail &amp; Booking | Beauty Salon</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,typography"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0"
+    rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;display=swap"
+    rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            primary: "#e11d48", // A sophisticated rose/red color inspired by the logo
+            "background-light": "#ffffff",
+            "background-dark": "#0f172a",
+          },
+          fontFamily: {
+            sans: ["Inter", "sans-serif"],
+            display: ["Inter", "sans-serif"],
+          },
+          borderRadius: {
+            DEFAULT: "0.5rem",
+            'large': '1rem',
+          },
+        },
+      },
+    };
+  </script>
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+    }
+
+    .font-display {
+      font-family: 'Inter', sans-serif;
+    }
+
+    .custom-scrollbar::-webkit-scrollbar {
+      width: 4px;
+    }
+
+    .custom-scrollbar::-webkit-scrollbar-thumb {
+      background: #cbd5e1;
+      border-radius: 10px;
+    }
+  </style>
+</head>
+
+<body
+  class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 transition-colors duration-300">
+  <header class="sticky top-0 z-50 bg-black text-white shadow-md">
+    <div class="container mx-auto px-4 md:px-8 py-4 flex items-center justify-between">
+      <div class="flex items-center gap-2">
+        <a href="index.html" class="text-2xl font-extrabold tracking-tighter flex items-center">
+          aura beauty bar<span class="text-primary">.</span>
+        </a>
+        <div
+          class="hidden md:block text-[10px] uppercase tracking-widest opacity-70 ml-2 border-l border-white/20 pl-2">
+          (luxury family salon)
+        </div>
+      </div>
+      <nav class="hidden md:flex items-center space-x-8 text-xs font-semibold tracking-widest uppercase">
+        <a class="flex items-center gap-2 hover:text-primary transition-colors" href="services.html">
+          <span class="material-icons text-lg">home_repair_service</span> SERVICES
+        </a>
+        <a class="flex items-center gap-2 hover:text-primary transition-colors" href="shop.html">
+          <span class="material-icons text-lg">shopping_bag</span> SHOP
+        </a>
+        <a class="flex items-center gap-2 hover:text-primary transition-colors" href="about.html">
+          <span class="material-icons text-lg">list_alt</span> ABOUT US
+        </a>
+      </nav>
+      <div class="flex items-center gap-4">
+        <button class="md:hidden material-icons">menu</button>
+        <a href="booking.html"
+          class="bg-primary text-white px-5 py-2 rounded-full text-xs font-bold uppercase tracking-wider hover:opacity-90 transition-opacity">
+          Book Now
+        </a>
+      </div>
+    </div>
+  </header>
+  <main class="max-w-7xl mx-auto px-6 py-8">
+    <nav class="flex mb-8 text-sm text-slate-500 dark:text-slate-400">
+      <a class="hover:text-primary" href="#">Home</a>
+      <span class="mx-2">/</span>
+      <a class="hover:text-primary" href="#">Services</a>
+      <span class="mx-2">/</span>
+      <span class="text-slate-900 dark:text-slate-100 font-medium">Gel Manicure</span>
+    </nav>
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+      <div class="lg:col-span-7 space-y-6">
+        <div class="relative aspect-[16/9] rounded-2xl overflow-hidden shadow-2xl">
+          <img alt="Gel Manicure Close-up" class="w-full h-full object-cover"
+            src="https://lh3.googleusercontent.com/aida-public/AB6AXuCnV8n50EZlKxHZhgOKG9lMC6pOvzs6D2CFrhCZerlGzzwkAwn6i2hs1eNbCYlUWn2fZQpxbeYig0JVQ7vS_KEzY4y1XfpEZhn4mAcnmeJofRXMqCvV1BnreO1JJofMrFogdDUGZHxQsueF3gC9FA0nr4dZCjtXD4gk9HIWv3kXU_V6RkUD__a0OMp6Sy1W8yAo4nm8H5BPsaV8bzXnGpjcliBct4s_xpXtgUrWS9ytTEoVk7QZZLBhVdTdKMuWzWuO1CgmqxGW6Q" />
+          <button
+            class="absolute top-4 right-4 bg-white/20 hover:bg-white/40 backdrop-blur-md p-3 rounded-full text-white transition-all">
+            <span class="material-icons">favorite_border</span>
+          </button>
+        </div>
+        <div class="grid grid-cols-4 gap-4">
+          <div class="aspect-square rounded-xl overflow-hidden ring-2 ring-primary">
+            <img alt="Thumbnail 1" class="w-full h-full object-cover cursor-pointer hover:opacity-80 transition-opacity"
+              src="https://lh3.googleusercontent.com/aida-public/AB6AXuBZyvjjwQ4nr6m4OYpqRm3wBL3DmTf9MFknbazAoQpuucqpedLOBVqACNg66K_5Ca-0l4jdb7KJnxAOqkRdfC_RR-StjIyIrmEKciGH-riq-nukG66d6GOyesyFKt1VrSrUXFGJsz59XIORLm_ckvUPEUApaLmsNqRkEaOF4Dm_5dp-MIACa-4CW5tLt4JMs0rcg0A1L2FIdMizuBdD4CKtFBx_PIrFzzLkW-WRPDPCXTEI8h6EupstIXAldniV4U6b_RwxJV1fig" />
+          </div>
+          <div class="aspect-square rounded-xl overflow-hidden">
+            <img alt="Thumbnail 2" class="w-full h-full object-cover cursor-pointer hover:opacity-80 transition-opacity"
+              src="https://lh3.googleusercontent.com/aida-public/AB6AXuD_njXaybeVVs8gb7dzt7rUEuAmm29MQzPbsrViLxI-m9pVJJ91gDj1c85hahWGXzI9DbYO91w05tKdiutrCmkgtVyoSdn14_F-qc2vbOXSs1YXr4jUdduqIAhf91aM4toLWDSLD9TnsXSfndp7q6BOQhX34v7qVMo2g_idM32_tvHGjIS_eJXy4np8clMMRx9HsjTqvWnvzPoWnLf78RxQRJFOy8L1wd7-SN479GNQOcmrDhivMCDTMXsUlRMFsM-CVn4oEVoTmQ" />
+          </div>
+          <div class="aspect-square rounded-xl overflow-hidden">
+            <img alt="Thumbnail 3" class="w-full h-full object-cover cursor-pointer hover:opacity-80 transition-opacity"
+              src="https://lh3.googleusercontent.com/aida-public/AB6AXuDZOyiB1XPFCYhaaTxWYEgxNSQ559oBCR0QuhLINSPplJ4MysIYKoE4AFOvrW4ELc-BQZqLX_gBdgN2yq37H_TIwAcTVAkCzf3A765My0iQFGMOXy4WKhR2biFsWDbg3SSB79sv3y01grgbziMaUpNqs8Wh1-dwzNAJMOb1QFQZpihxe_JzFbbFb9KjCIddiLTWUray9zsh_AX3Izw6QeySEbjjhEZbPN0hr3L6tyRb6fSsDj3a5C-mkisz-JQPDpARKM0njiEGNQ" />
+          </div>
+          <div class="aspect-square rounded-xl overflow-hidden relative group">
+            <img alt="Thumbnail 4"
+              class="w-full h-full object-cover cursor-pointer group-hover:opacity-80 transition-opacity"
+              src="https://lh3.googleusercontent.com/aida-public/AB6AXuCjIjfy3OyDGozArhvyCwRNBzZjsXOXGViYGpHAJv-cNwCulTmtXCe8CRjSps4wgZEoP9HHjvzW7v8LO7hBffEveiRh_1Iiv4tHkB6foogWThUlUZVsRg6Xf-1Ty0SNB9gIjNDcTdyTZSVL4HoYDzyDq_k7GxSNLvJEo35JYS0dNea2fGQ9n61oZHnFe1OBsm8JNqDUS1RTbCY9n9C6IH-IyYNyA1HYxdT_CTkXOBL3nTdDLvNb5Hp6eBA_j3ybstLoQjSDfXfjQQ" />
+            <div class="absolute inset-0 bg-black/40 flex items-center justify-center pointer-events-none">
+              <span class="text-white font-bold">+12</span>
+            </div>
+          </div>
+        </div>
+        <div class="prose dark:prose-invert max-w-none pt-6 border-t border-slate-200 dark:border-slate-800">
+          <h3 class="font-display text-2xl mb-4">Service Description</h3>
+          <p class="text-slate-600 dark:text-slate-400 leading-relaxed">
+            Our Signature Gel Manicure offers a long-lasting, high-gloss finish that stays flawless for up to three
+            weeks. This treatment includes meticulous cuticle care, nail shaping, and a soothing hand massage, followed
+            by the application of premium, chip-resistant gel polish cured under UV/LED light.
+          </p>
+          <ul class="list-none p-0 grid grid-cols-1 md:grid-cols-2 gap-4">
+            <li class="flex items-center gap-3">
+              <span class="material-icons text-primary">check_circle</span>
+              <span>Chip-resistant for 21+ days</span>
+            </li>
+            <li class="flex items-center gap-3">
+              <span class="material-icons text-primary">check_circle</span>
+              <span>Deep cuticle treatment included</span>
+            </li>
+            <li class="flex items-center gap-3">
+              <span class="material-icons text-primary">check_circle</span>
+              <span>Premium organic gel options</span>
+            </li>
+            <li class="flex items-center gap-3">
+              <span class="material-icons text-primary">check_circle</span>
+              <span>Gentle removal (optional add-on)</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="lg:col-span-5">
+        <div
+          class="sticky top-28 bg-slate-50 dark:bg-slate-900/50 border border-slate-200 dark:border-slate-800 rounded-3xl p-8 shadow-sm">
+          <div class="mb-6">
+            <span
+              class="inline-block px-3 py-1 bg-rose-100 dark:bg-rose-900/30 text-primary text-xs font-bold rounded-full mb-3 uppercase tracking-wider">Nail
+              Care</span>
+            <h1 class="text-3xl font-display font-bold mb-2">Signature Gel Manicure</h1>
+            <div class="flex items-center gap-4 text-sm">
+              <div class="flex items-center text-amber-500">
+                <span class="material-icons text-sm">star</span>
+                <span class="material-icons text-sm">star</span>
+                <span class="material-icons text-sm">star</span>
+                <span class="material-icons text-sm">star</span>
+                <span class="material-icons text-sm">star_half</span>
+                <span class="ml-1 font-semibold">4.8</span>
+              </div>
+              <span class="text-slate-400">(124 reviews)</span>
+            </div>
+          </div>
+          <div class="space-y-6 mb-8">
+            <div
+              class="flex items-center justify-between p-4 bg-white dark:bg-slate-800 rounded-2xl border border-slate-100 dark:border-slate-700">
+              <div class="flex items-center gap-3">
+                <div
+                  class="w-10 h-10 rounded-full bg-slate-100 dark:bg-slate-700 flex items-center justify-center text-primary">
+                  <span class="material-icons">schedule</span>
+                </div>
+                <div>
+                  <p class="text-xs text-slate-500 uppercase font-bold tracking-tight">Duration</p>
+                  <p class="font-semibold">60 Minutes</p>
+                </div>
+              </div>
+              <div class="h-8 w-px bg-slate-200 dark:bg-slate-700"></div>
+              <div class="flex items-center gap-3 text-right">
+                <div>
+                  <p class="text-xs text-slate-500 uppercase font-bold tracking-tight">Price</p>
+                  <p class="font-semibold text-xl text-primary">₹3,600</p>
+                </div>
+              </div>
+            </div>
+            <div>
+              <label class="block text-sm font-semibold mb-3">Select Date</label>
+              <div class="flex gap-3 overflow-x-auto pb-2 custom-scrollbar">
+                <button
+                  class="flex-shrink-0 w-16 h-20 rounded-2xl border-2 border-primary bg-rose-50 dark:bg-rose-900/20 flex flex-col items-center justify-center transition-all">
+                  <span class="text-xs font-medium opacity-60">MON</span>
+                  <span class="text-lg font-bold">12</span>
+                </button>
+                <button
+                  class="flex-shrink-0 w-16 h-20 rounded-2xl border border-slate-200 dark:border-slate-700 hover:border-primary flex flex-col items-center justify-center transition-all">
+                  <span class="text-xs font-medium opacity-60">TUE</span>
+                  <span class="text-lg font-bold">13</span>
+                </button>
+                <button
+                  class="flex-shrink-0 w-16 h-20 rounded-2xl border border-slate-200 dark:border-slate-700 hover:border-primary flex flex-col items-center justify-center transition-all">
+                  <span class="text-xs font-medium opacity-60">WED</span>
+                  <span class="text-lg font-bold">14</span>
+                </button>
+                <button
+                  class="flex-shrink-0 w-16 h-20 rounded-2xl border border-slate-200 dark:border-slate-700 hover:border-primary flex flex-col items-center justify-center transition-all">
+                  <span class="text-xs font-medium opacity-60">THU</span>
+                  <span class="text-lg font-bold">15</span>
+                </button>
+                <button
+                  class="flex-shrink-0 w-16 h-20 rounded-2xl border border-slate-200 dark:border-slate-700 hover:border-primary flex flex-col items-center justify-center transition-all">
+                  <span class="text-xs font-medium opacity-60">FRI</span>
+                  <span class="text-lg font-bold">16</span>
+                </button>
+              </div>
+            </div>
+            <div>
+              <label class="block text-sm font-semibold mb-3">Select Stylist</label>
+              <div class="grid grid-cols-2 gap-3">
+                <button
+                  class="flex items-center gap-3 p-3 rounded-xl border border-primary bg-rose-50 dark:bg-rose-900/20 text-left">
+                  <img alt="Stylist Sarah" class="w-10 h-10 rounded-full object-cover"
+                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuClaJvFQRimlas6tFHEI46IBuZYAoEcxFXu1W_VfVOgkOu0xEqrf9HkxT7WZw7TQS9ePp3l34_bOoaWF8DPAVVJt8kL8q7FVQkN3w4wvURueJ_kgPmxjpElfCOUOvoqda7JfxpSA56Pu6GsamMFXo89OBcy3uHZgPm5VEjsTwlaiuC7-yRrUcxSEI65ZfkPNDgbHoWWe32nvZv6YLU4IiJ7h_GWRATBxG3JH9-0OjWqYpnErO29VsdQBdU532v5qA7OHcrAqmiq2g" />
+                  <div>
+                    <p class="text-sm font-bold">Sarah J.</p>
+                    <p class="text-[10px] text-slate-500">Expert</p>
+                  </div>
+                </button>
+                <button
+                  class="flex items-center gap-3 p-3 rounded-xl border border-slate-200 dark:border-slate-700 hover:border-primary text-left transition-colors">
+                  <img alt="Stylist Elena" class="w-10 h-10 rounded-full object-cover"
+                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuDqPDlPqpxWu7XGQXspOe68I8UkpNJUFOw4uAYC3SsRjsrU6u0VPOlwJZwApF7Wl-f1kpth2psaKG46LVx3JIsOohanI4PIk1PhkChlUTgLnLrXjzZiiQRzyCSUgcJP5mdXHumGcwVTLJtcJ1_rK_UWxCXWMm3QWPy1D77jx6fJnWRNeV5IPNBmpMq1DnVEkq1vgIdWWiu2P3frIswVY5r-wTMncgcCo-n67Nuw0QhzbTPxdzNnDc-0tHbr0-6_jh11BKWStj7Nlw" />
+                  <div>
+                    <p class="text-sm font-bold">Elena R.</p>
+                    <p class="text-[10px] text-slate-500">Senior</p>
+                  </div>
+                </button>
+              </div>
+            </div>
+          </div>
+          <button
+            class="w-full bg-primary text-white py-4 rounded-2xl font-bold text-lg hover:bg-rose-700 transition-all shadow-xl shadow-rose-200 dark:shadow-none flex items-center justify-center gap-2">
+            BOOK APPOINTMENT
+            <span class="material-icons">arrow_forward</span>
+          </button>
+          <p class="text-center text-xs text-slate-400 mt-4">
+            Free cancellation up to 24 hours before your visit.
+          </p>
+        </div>
+      </div>
+    </div>
+    <section class="mt-24">
+      <h2 class="text-3xl font-display font-bold mb-8">Related Services</h2>
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-6">
+        <div class="group cursor-pointer">
+          <div class="aspect-[4/5] rounded-2xl overflow-hidden mb-4 bg-slate-100 dark:bg-slate-800">
+            <img alt="Pedicure"
+              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+              src="https://lh3.googleusercontent.com/aida-public/AB6AXuASRuuA7uOxGl8_ZY24fWvrVw4LRnBbSWrKgHFLi8oxECbFYy25kpEYN0qNInXeyobyXkwpGpxaCMSclJadQ-n1IuCFyvdiNcKxokrUjDlHQxWvhLFECp7vgQMbp8aRk5YzffH9qe9-AkDhotKXVO9LikN30cqQIn8La4lXE9maRZ5zyXJvta1MgMWgwFiEg2wYMgkEg2S7Y7fJld2t4NQb4ENnCD5aYAOaoUkCgMdkuap1k-gdLj6lSynAtAy8VYGg5sa2_xSlbw" />
+          </div>
+          <h4 class="font-bold text-lg group-hover:text-primary transition-colors">Deluxe Pedicure</h4>
+          <p class="text-sm text-slate-500">75 mins • ₹5,200</p>
+        </div>
+        <div class="group cursor-pointer">
+          <div class="aspect-[4/5] rounded-2xl overflow-hidden mb-4 bg-slate-100 dark:bg-slate-800">
+            <img alt="Nail Art"
+              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+              src="https://lh3.googleusercontent.com/aida-public/AB6AXuBCTkzUELSRZWvhKvc9t359sH0rJiQUeuNdvxDqZYEjC_EEtUi-6T-xV6pO1wWR45rY25U0xcBM2KZii4wmAHBx5Kt6mnT0XQtt23Y6m_hEY1NBI1lBYlb0NCZLGJfrPiELvixaS6XofcXMpjQI8oIl82xmDrGa-qQJShMlMC00OKdpN5lWQcS9ABMNWv-6xDiMA5lbjjwMeMy3HwmuNQHEc-6viXhy-JBDpemiQx8RYrGFH3NiNNk8h17Ug61h3coP-l7BeLtj4Q" />
+          </div>
+          <h4 class="font-bold text-lg group-hover:text-primary transition-colors">Custom Nail Art</h4>
+          <p class="text-sm text-slate-500">30 mins • From ₹1,200</p>
+        </div>
+        <div class="group cursor-pointer">
+          <div class="aspect-[4/5] rounded-2xl overflow-hidden mb-4 bg-slate-100 dark:bg-slate-800">
+            <img alt="Paraffin Treatment"
+              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+              src="https://lh3.googleusercontent.com/aida-public/AB6AXuDhWoOteprc-VGiVaiHmIJWQLf0kiD38uvPHAaAonw3W1hRwoZAZtUSJXpUlb7WRBsYfXOLWSAppymXn67hB6FUd5Z8mzMmoy1JkENywoZldMnxE-v8rlZ-bA9bQcLKL02BgziLb3wrwKXqEZQpQLr9S7ikqIdPgjIPSCEY0yKeqX093UTPDbe6jJH80M1KBmlZbmRhtwUCu-IqS2AYs1Z6kplhshRbPyjQHcZpfcgDmOcGN9gMkEeP9FlfY6WnyBCu1-pw8TZJGQ" />
+          </div>
+          <h4 class="font-bold text-lg group-hover:text-primary transition-colors">Paraffin Wax</h4>
+          <p class="text-sm text-slate-500">15 mins • ₹1,600</p>
+        </div>
+        <div class="group cursor-pointer">
+          <div class="aspect-[4/5] rounded-2xl overflow-hidden mb-4 bg-slate-100 dark:bg-slate-800">
+            <img alt="Classic Manicure"
+              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+              src="https://lh3.googleusercontent.com/aida-public/AB6AXuAFWqgHNmUoSto9go4M2lNuDHnQpvq9NlkP-gAH8qDjnPNmVkpfFmcO8XtbjYrin0ajvwj1bIarjyKZIL9qFlwck9YPIoOE0Ly0yRShTN6wDXtOhbHfw__Go0UU7ovRG3vbJFYUyOzARcGEmidLbSNJgbfS-ns6tIlltolkruBtP6q_Hh8-j13RK-oi7YqV0Adajl5Jsg5907uI63-GHnlSkdfuLSYc3KyVzlQWDeI-waEjuc0T7DE2BLzs3FdxSBTF250etKe5WA" />
+          </div>
+          <h4 class="font-bold text-lg group-hover:text-primary transition-colors">Classic Polish</h4>
+          <p class="text-sm text-slate-500">45 mins • ₹2,800</p>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="bg-slate-950 text-white py-12 border-t border-slate-800">
+    <div class="container mx-auto px-4 md:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
+        <div class="col-span-1 md:col-span-1">
+          <div class="text-3xl font-extrabold tracking-tighter mb-4">
+            aura beauty bar<span class="text-primary">.</span>
+          </div>
+          <p class="text-slate-400 text-sm leading-relaxed mb-6">
+            The ultimate destination for luxury beauty and wellness. Experience premium hair, skin, and spa services
+            delivered by experts.
+          </p>
+          <div class="flex space-x-4">
+            <a class="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center hover:bg-primary transition-colors"
+              href="#">
+              <span class="material-icons text-sm">facebook</span>
+            </a>
+            <a class="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center hover:bg-primary transition-colors"
+              href="#">
+              <span class="material-icons text-sm">photo_camera</span>
+            </a>
+            <a class="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center hover:bg-primary transition-colors"
+              href="#">
+              <span class="material-icons text-sm">alternate_email</span>
+            </a>
+          </div>
+        </div>
+        <div>
+          <h4 class="font-bold uppercase tracking-widest text-sm mb-6">Quick Links</h4>
+          <ul class="space-y-4 text-sm text-slate-400">
+            <li><a class="hover:text-white transition-colors" href="services.html">Our Services</a></li>
+            <li><a class="hover:text-white transition-colors" href="#">Find a Store</a></li>
+            <li><a class="hover:text-white transition-colors" href="#">Academy</a></li>
+            <li><a class="hover:text-white transition-colors" href="about.html">Contact Us</a></li>
+            <li><a class="hover:text-white transition-colors" href="admin-appointments.html">Admin Panel</a></li>
+            <li><a class="hover:text-white transition-colors" href="home-service-booking.html">Home Service</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="font-bold uppercase tracking-widest text-sm mb-6">Support</h4>
+          <ul class="space-y-4 text-sm text-slate-400">
+            <li><a class="hover:text-white transition-colors" href="#">FAQs</a></li>
+            <li><a class="hover:text-white transition-colors" href="#">Terms of Service</a></li>
+            <li><a class="hover:text-white transition-colors" href="#">Privacy Policy</a></li>
+            <li><a class="hover:text-white transition-colors" href="#">Return Policy</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="font-bold uppercase tracking-widest text-sm mb-6">Newsletter</h4>
+          <p class="text-sm text-slate-400 mb-4">Get the latest beauty trends and salon offers.</p>
+          <div class="flex">
+            <input class="bg-slate-900 border-none rounded-l-lg py-3 px-4 w-full focus:ring-1 ring-primary"
+              placeholder="Email" type="text" />
+            <button class="bg-primary px-4 rounded-r-lg"><span class="material-icons">send</span></button>
+          </div>
+        </div>
+      </div>
+      <div
+        class="pt-8 border-t border-slate-800 flex flex-col md:flex-row items-center justify-between gap-4 text-xs text-slate-500 uppercase tracking-widest">
+        <p>© 2024 Aura Beauty Bar. All rights reserved.</p>
+        <div class="flex gap-6">
+          <span class="flex items-center gap-1"><span class="material-icons text-xs">verified_user</span> Secure
+            Checkout</span>
+          <span class="flex items-center gap-1"><span class="material-icons text-xs">local_shipping</span> Fast
+            Delivery</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <button
+    class="fixed bottom-6 right-6 w-14 h-14 rounded-full bg-slate-900 text-white dark:bg-white dark:text-slate-900 shadow-2xl flex items-center justify-center z-50 hover:scale-110 active:scale-95 transition-all"
+    onclick="document.documentElement.classList.toggle('dark')">
+    <span class="material-icons dark:hidden">dark_mode</span>
+    <span class="material-icons hidden dark:block">light_mode</span>
+  </button>
+
+</body>
+
+</html>
